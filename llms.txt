@@ -1,6 +1,6 @@
 # Zach Conn
 
-> Building high-consequence systems and the engineering organizations behind them. Previously built FlightAware’s tracking and AI engines and served as CTO.
+> Building high-consequence systems and the engineering organizations behind them. Built FlightAware’s tracking and AI engines and served as its CTO through the Collins Aerospace acquisition. Now Director of Engineering at Collins.
 
 Current focus area: Machine-checked proofs can shift the verification bottleneck in safety-critical software. How far can autonomous verification scale?
 
