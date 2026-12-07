@@ -11,25 +11,6 @@ Current focus area: Machine-checked proofs can shift the verification bottleneck
 - Global ADS-B Network: 34,000+ ground receivers. FlightAware’s worldwide [network of ground receivers](https://flightaware.com/adsb/); co-inventor on [U.S. Patent 10,490,086](https://patents.google.com/patent/US10490086).
 - Aviation ML (Foresight & Ascentia): 50%+ of U.S. travelers. Predictive flight analytics ([Foresight](https://flightaware.com/commercial/foresight)) deployed to airlines carrying over half of U.S. travelers, and NLP maintenance diagnostics ([Ascentia](https://www.rtx.com/collinsaerospace/what-we-do/industries/commercial-aviation/analytics-solutions/ascentia-analytics-services)) across 200+ Republic Airways aircraft.
 
-## Experiments: Software
-
-- [lean1090](https://zachconn.com/#lean1090): 2.67× the single-core throughput of Rust’s rs1090; 2.01× with CPR. Pure Lean 4 Mode S / ADS-B decoder, machine-proved equivalent to an ICAO-based spec over 26 rounds of agent optimization. Found 12 spec discrepancies in rs1090. Source: https://github.com/zpconn/lean1090
-- [proving-sqlite](https://zachconn.com/#proving-sqlite): 18 / 22 record-decoding functions proved free of checked UB on 3 platforms. CBMC proofs written by a coding-agent swarm against unmodified SQLite, uncovering 2 SQLite issues and 18 CBMC issues. 56 cross-vendor sessions over 81 hours. Source: https://github.com/zpconn/proving-sqlite
-- [aerostore](https://zachconn.com/#aerostore): 9.09× PostgreSQL 16’s throughput at 4.6× lower p99, matched synthetic trials. Experimental shared-memory Rust transactional database for HyperFeed’s live flight state, co-evolved with Verus, Lean, TLA+ and reference-replay guardrails. Source: https://github.com/zpconn/aerostore
-
-## Experiments: Mathematics & AI research (testbeds for autonomous verification · unrefereed · machine-checked)
-
-- [relu-finite-width-separation](https://zachconn.com/#relu-finite-width-separation): Θ(1/√m) not O(1/m): moving ReLU gates break the finite-width law. Lean 4 proof on two-layer networks: moving gates and Filippov sliding slow convergence to Θ(1/√m), while smooth activations and frozen-gate ReLU stay O(1/m). Source: https://github.com/zpconn/relu-finite-width-separation
-- [igp24-axplorer](https://zachconn.com/#igp24-axplorer): 234 degree-24 polynomials accepted across 16 Galois groups. Entry in SAIR’s inverse Galois competition on Axiom’s Axplorer: algebraic constructions plus GPU-trained transformers, verified exactly in Magma and PARI. Source: https://github.com/zpconn/igp24-axplorer
-- [twin-free-l-functions](https://zachconn.com/#twin-free-l-functions): Same zeros for every Dirichlet L-function in Re s > 0, with twin primes erased. Lean 4, after Grosswald–Schnitzer (1978): primes reweighted in {0, 1, 2} to erase every twin pair, keeping every non-gap-2 pattern. No PNT or GRH assumed. Source: https://github.com/zpconn/twin-free-l-functions
-
-## Experiments: Also in Lean 4
-
-- [layer-rate-bias](https://zachconn.com/#layer-rate-bias): 94 / 96 paired runs matched the prediction, at width 32,768. For wide two-layer ReLU networks trained on regular circle grids, predicts before training how changing the hidden-layer learning rate shifts the average prediction away from the training points. Source: https://github.com/zpconn/layer-rate-bias
-- [cuboctahedron](https://zachconn.com/#cuboctahedron): 97,297,200 exact cases, reduced from a 2010 3D billiards question. Conditional, work-in-progress reduction of a 2010 undergraduate question: does the cuboctahedron have a periodic billiard path hitting all 14 faces once? Full certificate checking remains open. Source: https://github.com/zpconn/cuboctahedron
-- [twin-correlations](https://zachconn.com/#twin-correlations): θ < 9/17 truncation level reached, machine-checked. Unconditional Lean proof of an asymptotic for shift-2 correlations of truncated von Mangoldt functions below level 9/17. Not a record; what it adds is the machine-checked proof. Source: https://github.com/zpconn/twin-correlations
-- [truncated-mangoldt-holder](https://zachconn.com/#truncated-mangoldt-holder): O_h(X) sharp bounds on absolute shifted correlations. Sharp O_h(X) bounds and Hölder continuity for shifted truncated von Mangoldt correlations on compact subintervals of (1/2, 1), carrying interior asymptotics onto boundary levels. Source: https://github.com/zpconn/truncated-mangoldt-holder
-
 ## Papers, patents & notes
 
 - [Hodge–de Rham theory on fractal graphs and fractals](https://arxiv.org/abs/1206.1310): Paper · Commun. Pure Appl. Anal. 2014. With Skye Aaron, Robert Strichartz and Hui Yu. 13 (2014), no. 2, 903–928. [arXiv:1206.1310](https://arxiv.org/abs/1206.1310)

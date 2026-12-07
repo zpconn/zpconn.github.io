@@ -173,9 +173,6 @@ h1 .soft { color: var(--ink-2); }
 .threads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem var(--gap); }
 .threads h3, .ledger h3, .edu h3 { margin: 0; font-size: var(--fs-h3); font-weight: 500; line-height: 1.35; }
 .threads p { margin: 0.55rem 0 0; color: var(--ink-2); }
-.thesis { margin-top: 2.75rem; padding-top: 1.4rem; border-top: 1px solid var(--rule); max-width: 40em; }
-.thesis-label { margin: 0; color: var(--accent); font-size: 0.9375rem; }
-.thesis-text { margin: 0.45rem 0 0; font-size: var(--fs-lede); line-height: 1.5; color: var(--ink); text-wrap: pretty; }
 
 /* Work */
 .ledger, .edu, .refs, .news { list-style: none; margin: 0; padding: 0; }
@@ -477,7 +474,7 @@ a.quiet:hover { text-decoration-color: var(--accent); }
     <section class="sect" id="agenda" aria-labelledby="agenda-h">
       <h2 class="sc" id="agenda-h">Current agenda</h2>
       <div class="sect-body">
-        <p class="intro statement">After a decade helping build FlightAware and applying machine learning to aviation, my work as Director of Engineering, Connected Aviation Architecture at Collins Aerospace centers on architecture for critical aviation systems—air traffic management, airspace modernization and global aviation networks—alongside work on whether coding agents paired with formal verification can make high-assurance software practical.</p>
+        <p class="intro statement">After a decade helping build FlightAware and applying machine learning to aviation, my work as Director of Engineering at Collins Aerospace centers on architecture for critical aviation systems—air traffic management, airspace modernization and global aviation networks—alongside work on whether coding agents paired with formal verification can make high-assurance software practical.</p>
         <div class="threads">
           <div>
             <h3>Air traffic management</h3>
@@ -489,16 +486,12 @@ a.quiet:hover { text-decoration-color: var(--accent); }
           </div>
           <div>
             <h3>AI formal verification</h3>
-            <p>Agents that produce software and hardware designs with machine-checked proofs of correctness. I test the method in public with <a href="../#lean1090">lean1090</a> and <a href="../#proving-sqlite">proving-sqlite</a>.</p>
+            <p>Agents that produce software and hardware designs with machine-checked proofs of correctness. I test the method in public with <a href="https://github.com/zpconn/lean1090">lean1090</a> and <a href="https://github.com/zpconn/proving-sqlite">proving-sqlite</a>.</p>
           </div>
           <div>
             <h3>Agentic engineering</h3>
             <p>Using coding agents on <span class="nw">safety-critical</span> programs, and the verification and review practices that let teams trust the result.</p>
           </div>
-        </div>
-        <div class="thesis">
-          <p class="thesis-label sc">Thesis</p>
-          <p class="thesis-text">Verification lets coding swarms scale by reducing their dependence on human review. I&nbsp;believe verified coding swarms obey scaling laws of their own, in productivity and economic efficiency.</p>
         </div>
       </div>
     </section>
@@ -525,7 +518,7 @@ a.quiet:hover { text-decoration-color: var(--accent); }
                   <span class="kind">slides</span>
                   <div>
                     <h4><a href="../notes/periodic-billiard-orbits.pdf">Periodic billiard orbits in convex polytopes</a></h4>
-                    <p>Penn State REU, with Nell Kroeger and Ray Navarrete. It left open whether a periodic orbit in the cuboctahedron can hit each face exactly once, the question my <a href="../#cuboctahedron">cuboctahedron</a> formalization addresses.</p>
+                    <p>Penn State REU, with Nell Kroeger and Ray Navarrete. It left open whether a periodic orbit in the cuboctahedron can hit each face exactly once, the question my <a href="https://github.com/zpconn/cuboctahedron">cuboctahedron</a> formalization addresses.</p>
                   </div>
                 </li>
                 <li>
@@ -661,8 +654,8 @@ a.quiet:hover { text-decoration-color: var(--accent); }
     <section class="sect" id="figures" aria-labelledby="figures-h">
       <h2 class="sc" id="figures-h">Figure notes</h2>
       <div class="sect-body">
-        <p class="sect-lead">Figures 1 and 12 are on the <a href="../#fig-1">front page</a>. Figures 2 to 11 each sit on their project’s page, and appear in miniature on the front page and the <a href="../experiments/">experiments page</a>.</p>
-        <div class="fignotes"><p>Figure 1 is computed in your browser from the definitions in the ADS-B standard. At latitude φ there are NL(φ)&nbsp;=&nbsp;⌊2π&#8202;/&#8202;arccos(1&nbsp;−&nbsp;(1&nbsp;−&nbsp;cos&nbsp;π/30)&#8202;/&#8202;cos²φ)⌋ longitude zones, and YZ and XZ are the aircraft’s offsets within its 6° latitude zone and its 360°/NL longitude zone, rounded to 17 bits in the even frame. Coastlines are from Natural Earth. Figure 2 plots the benchmark log in the lean1090 repository. Figure 3 draws the calls among the functions in scope from the SQLite source pinned in the proving-sqlite repository, with each function’s status from its results table. Figure 4 charts benchmark evidence from the aerostore repository. Figure 5 plots roots computed from the accepted polynomials in the igp24-axplorer repository. Figure 6 multiplies ζ(½ + it), evaluated with mpmath, by the Euler factors the reweighting changes: those of 5 and of every twin pair below one million, with a seeded coin choosing which twin keeps the weight. Figure 7 plots the frozen- and moving-gate runs recorded in the relu-finite-width-separation repository: variance-reduced estimates of the expected shortfall at six widths, from 256 seed families per grid with frozen gates and 24 with moving ones. Figure 8 plots the paired gradient-flow runs recorded in the layer-rate-bias repository, at three training points and 32,768 neurons. Figure 9 unfolds a billiard path by reflecting the cuboctahedron across each face the path strikes. Figure 10 is computed from the definition of Λ<sub>R</sub> by a sieve over divisors, at N = 10<sup>7</sup>, and Figure 11 is computed in your browser from the same definition. Figure 12 is computed in your browser too: the values at the three corners determine a unique harmonic function on the gasket, extended cell by cell with the ⅕–⅖ rule, in which each new vertex takes ⅖ of the value at each neighboring vertex and ⅕ of the opposite one. Set in Spectral and IBM Plex Mono.</p></div>
+        <p class="sect-lead">Figures 1 and 2 are on the <a href="../#fig-1">front page</a>.</p>
+        <div class="fignotes"><p>Figure 1 is computed in your browser from the definitions in the ADS-B standard. At latitude φ there are NL(φ)&nbsp;=&nbsp;⌊2π&#8202;/&#8202;arccos(1&nbsp;−&nbsp;(1&nbsp;−&nbsp;cos&nbsp;π/30)&#8202;/&#8202;cos²φ)⌋ longitude zones, and YZ and XZ are the aircraft’s offsets within its 6° latitude zone and its 360°/NL longitude zone, rounded to 17 bits in the even frame. Coastlines are from Natural Earth. Figure 2 is computed in your browser too: the values at the three corners determine a unique harmonic function on the gasket, extended cell by cell with the ⅕–⅖ rule, in which each new vertex takes ⅖ of the value at each neighboring vertex and ⅕ of the opposite one. Set in Spectral and IBM Plex Mono.</p></div>
       </div>
     </section>
   </main>
