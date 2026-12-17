@@ -23,6 +23,7 @@ What I’m currently thinking about: Machine-checked proofs can shift the verifi
 
 - [X](https://x.com/zpconn)
 - [GitHub](https://github.com/zpconn)
+- [LinkedIn](https://www.linkedin.com/in/zpconn/)
 - Houston, Texas
 - Rice University (B.A. Math)
 
