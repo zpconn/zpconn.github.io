@@ -157,9 +157,6 @@ def writing(sect, repo):
     for item in sect.all('item'):
         a = item.one(tag='h3').one(tag='a')
         L.append(f'- [{text(a)}]({absolute(a.attrs["href"])}): {sentence(text(item.one("kind")))} {md(item.one("by"))}')
-    essays = sect.one('essays')
-    L += ['', f'### {text(essays.one("kind"))}', '']
-    L += [f'- [{text(a)}]({absolute(a.attrs["href"])})' for a in essays.one(tag='ol').all(tag='a')]
     return L + ['']
 
 
@@ -175,8 +172,7 @@ def build(html):
 
     hero = home.one('hero')
     L += [f'# {text(hero.one(tag="h1"))}', '', f'> {text(hero.one("bio"))}', '']
-    thesis = hero.one('thesis')
-    L += [f'{text(thesis.one("label"))}: {text(thesis.one("thesis-text"))}', '']
+    L += [text(hero.one('thesis')), '']
 
     # The sections, in the order the page puts them.
     for sect in home.all('sect'):
@@ -191,11 +187,14 @@ def build(html):
         L.append(f'- [{text(a)}]({absolute(a.attrs["href"])})')
     L += [f'- {text(foot.one("where"))}', f'- {text(foot.one("meta").one(tag="span"))}', '']
 
-    # The long-form page: named as the masthead names it, described by the note under the essays.
-    more = home.one('essays').one('more')
-    href = more.one(tag='a').attrs['href']
+    # The long-form page: linked under the bio, named as the masthead names it and
+    # described by its own opening line (without the aside that points back here).
+    href = hero.one('more').one(tag='a').attrs['href']
     name = next((text(a) for nav in tree.root.all(tag='nav') for a in nav.all(tag='a') if a.attrs.get('href') == href), 'More')
-    L += ['## Optional', '', f'- [{name}]({absolute(href)}): {md(more, links=False).rsplit(":", 1)[0]}.', '']
+    lead = parse(ROOT / href / 'index.html').one(tag='h1')
+    lead.kids = [k for k in lead.kids if not (isinstance(k, Node) and k.has('soft'))]
+    about = text(lead).split(':', 1)[-1].strip()
+    L += ['## Optional', '', f'- [{name}]({absolute(href)}): {sentence(about[:1].upper() + about[1:])}', '']
     return '\n'.join(L)
 
 

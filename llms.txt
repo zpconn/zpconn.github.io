@@ -2,35 +2,30 @@
 
 > Building high-consequence systems and the engineering organizations behind them. Built FlightAware’s tracking and AI engines and served as its CTO through the Collins Aerospace acquisition. Now Director of Engineering at Collins.
 
-Current focus area: Machine-checked proofs can shift the verification bottleneck in safety-critical software. How far can autonomous verification scale?
+What I’m currently thinking about: Machine-checked proofs can shift the verification bottleneck in safety-critical software. How far can autonomous verification scale?
 
 ## Systems
 
-- U.S. Air Traffic Control (Collins Aerospace): 44,000+ daily flights. Architecture across [STARS](https://www.rtx.com/collinsaerospace/what-we-do/industries/air-traffic-management/automation/stars) and the bid for the FAA’s [Common Automation Platform](https://www.faa.gov/newsroom/faa-seeks-solutions-new-air-traffic-automation-system), plus AI-assisted formal verification across Connected Aviation and Avionics.
+- Collins Aerospace (U.S. air traffic control): 44,000+ daily flights. Architecture for a $1B+ portfolio and 1,000+ engineers, including [STARS](https://www.rtx.com/collinsaerospace/what-we-do/industries/air-traffic-management/automation/stars). Rolled out coding agents on the bid for the FAA’s [Common Automation Platform](https://www.faa.gov/newsroom/faa-seeks-solutions-new-air-traffic-automation-system); leading AI-assisted formal verification. Earlier, set standards for 20,000+ engineers.
 - HyperFeed & FlightAware: Billions of positions a day. Built [HyperFeed](https://www.flightaware.com/about/data-sources), the core distributed flight-tracking engine, through 10× growth; early engineer through CTO and acquisition by Collins Aerospace.
-- Global ADS-B Network: 34,000+ ground receivers. FlightAware’s worldwide [network of ground receivers](https://flightaware.com/adsb/); co-inventor on [U.S. Patent 10,490,086](https://patents.google.com/patent/US10490086).
+- Global ADS-B Network: 34,000+ ground receivers. FlightAware’s worldwide [network of ground receivers](https://flightaware.com/adsb/), picking up the positions aircraft broadcast.
 - Aviation ML (Foresight & Ascentia): 50%+ of U.S. travelers. Predictive flight analytics ([Foresight](https://flightaware.com/commercial/foresight)) deployed to airlines carrying over half of U.S. travelers, and NLP maintenance diagnostics ([Ascentia](https://www.rtx.com/collinsaerospace/what-we-do/industries/commercial-aviation/analytics-solutions/ascentia-analytics-services)) across 200+ Republic Airways aircraft.
 
-## Papers, patents & notes
+## Proofs, papers & patents
 
-- [Hodge–de Rham theory on fractal graphs and fractals](https://arxiv.org/abs/1206.1310): Paper · Commun. Pure Appl. Anal. 2014. With Skye Aaron, Robert Strichartz and Hui Yu. 13 (2014), no. 2, 903–928. [arXiv:1206.1310](https://arxiv.org/abs/1206.1310)
-- [Hyperfeed: FlightAware’s parallel flight tracking engine](https://www.tcl-lang.org/conferences/tcl2016/assets/talk37/hyperfeed-paper.pdf): Systems paper · Tcl/Tk 2016. 23rd Annual Tcl/Tk Conference, Houston, 2016.
-- [U.S. Patent 10,490,086](https://patents.google.com/patent/US10490086): Patent · 2019. Collecting airport ground positional data and notifying ground-based aircraft and other airport vehicles. Co-inventor.
-
-### Essays · Archived 2013–17
-
-- [Electromagnetism as curvature](https://zachconn.com/posts/2015-03-02-electromagnetism-as-curvature.html)
-- [The K combinator and effectful computations in Tcl](https://zachconn.com/posts/2013-06-17-k-combinator.html)
-- [An informal category-theoretic approach to monads](https://zachconn.com/posts/2016-02-10-an-informal-category-theoretic-approach-to-monads.html)
-- [Spherical alpha shapes](https://zachconn.com/posts/2014-05-20-spherical-alpha-shapes.html)
+- [Prime correlations over F_q[T] in characteristic 2](https://github.com/zpconn/char2-chowla-twin-primes): 2026 Formal proof. Extends theorems of Sawin and Shusterman (Annals of Mathematics, 2022) from odd characteristic, for large enough q. A demonstration of frontier research enabled by autonomous verification: small orchestrated swarms built a research library over months, another agent derived the proof, and Lean 4 checks every step. Preprint: [hexagon:2612.01091](https://hexagonmath.org/2612.01091v1)
+- [lean1090](https://github.com/zpconn/lean1090): 2026 Verified software. An ADS-B and Mode S decoder in pure Lean 4, proved to match its reference specification on every possible input. Coding agents rewrote it for speed over 26 rounds, and every round had to pass the proofs again. On the project’s benchmark it decodes 2.67× as fast as rs1090, a Rust decoder, on a single core.
+- [U.S. Patent 10,490,086](https://patents.google.com/patent/US10490086): 2019 Patent. Collecting airport ground positional data and notifying ground-based aircraft and other airport vehicles. Co-inventor.
+- [Hyperfeed: FlightAware’s parallel flight tracking engine](https://www.tcl-lang.org/conferences/tcl2016/assets/talk37/hyperfeed-paper.pdf): 2016 Systems paper · Tcl/Tk. 23rd Annual Tcl/Tk Conference, Houston, 2016.
+- [Hodge–de Rham theory on fractal graphs and fractals](https://arxiv.org/abs/1206.1310): 2014 Paper. With Skye Aaron, Robert Strichartz and Hui Yu. Commun. Pure Appl. Anal. 13 (2014), no. 2, 903–928. [arXiv:1206.1310](https://arxiv.org/abs/1206.1310)
 
 ## Contact
 
 - [X](https://x.com/zpconn)
 - [GitHub](https://github.com/zpconn)
 - Houston, Texas
-- Rice University (B.A. Math) · Set in Spectral & IBM Plex Mono
+- Rice University (B.A. Math)
 
 ## Optional
 
-- [Background](https://zachconn.com/background/): Work history, press, education, undergraduate notes and all eight essays.
+- [Background](https://zachconn.com/background/): Work history, press, education and earlier writing.
