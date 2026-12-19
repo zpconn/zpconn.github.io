@@ -1,12 +1,12 @@
 # Zach Conn
 
-> Building high-consequence systems and the engineering organizations behind them. Built FlightAware’s tracking and AI engines and served as its CTO through the Collins Aerospace acquisition. Now Director of Engineering at Collins.
+> Building high-consequence systems and the engineering organizations behind them. Built FlightAware’s tracking and AI engines and served as CTO through its acquisition by Collins Aerospace. Now Director of Engineering at Collins.
 
 What I’m currently thinking about: Machine-checked proofs can shift the verification bottleneck in safety-critical software. How far can autonomous verification scale?
 
 ## Systems
 
-- Collins Aerospace (U.S. air traffic control): 44,000+ daily flights. Architecture for a $1B+ portfolio and 1,000+ engineers, including [STARS](https://www.rtx.com/collinsaerospace/what-we-do/industries/air-traffic-management/automation/stars). Rolled out coding agents on the bid for the FAA’s [Common Automation Platform](https://www.faa.gov/newsroom/faa-seeks-solutions-new-air-traffic-automation-system); leading AI-assisted formal verification. Earlier, set standards for 20,000+ engineers.
+- Collins Aerospace (U.S. air traffic control): 44,000+ daily flights. Architecture for a $1B+ portfolio and 1,000+ engineers, including [STARS](https://www.rtx.com/collinsaerospace/what-we-do/industries/air-traffic-management/automation/stars). Rolled out coding agents on the bid for the FAA’s [Common Automation Platform](https://www.faa.gov/newsroom/faa-seeks-solutions-new-air-traffic-automation-system). Earlier, set standards for 20,000+ engineers.
 - HyperFeed & FlightAware: Billions of positions a day. Built [HyperFeed](https://www.flightaware.com/about/data-sources), the core distributed flight-tracking engine, through 10× growth; early engineer through CTO and acquisition by Collins Aerospace.
 - Global ADS-B Network: 34,000+ ground receivers. FlightAware’s worldwide [network of ground receivers](https://flightaware.com/adsb/), picking up the positions aircraft broadcast.
 - Aviation ML (Foresight & Ascentia): 50%+ of U.S. travelers. Predictive flight analytics ([Foresight](https://flightaware.com/commercial/foresight)) deployed to airlines carrying over half of U.S. travelers, and NLP maintenance diagnostics ([Ascentia](https://www.rtx.com/collinsaerospace/what-we-do/industries/commercial-aviation/analytics-solutions/ascentia-analytics-services)) across 200+ Republic Airways aircraft.
