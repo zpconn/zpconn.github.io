@@ -11,12 +11,12 @@
   const out = {};
   fig.querySelectorAll('[data-s]').forEach(e => { out[e.dataset.s] = e; });
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const TAU = Math.PI * 2, AGENTS = 48, SPEED = 0.75, HOLD = 7, FADE = 1.4;
+  const TAU = Math.PI * 2, AGENTS = 48, SPEED = 0.75, HOLD = 7, FADE = 1.4, OPENING = 0.7;
   const count = v => v.toLocaleString('en-US');
 
   let N = 0, X, Y, D, U, names, root, pub, height;   // the graph: seats, what each lemma uses, what uses it
   let done, need, taken, open, checked = 0;          // the state of the run
-  let agents = [], flashes = [], latest = -1, rest = 0, pulse = -1;
+  let agents = [], flashes = [], latest = -1, rest = 0, pulse = -1, ahead = false;
   let pointer = null, hover = -1;
   let cssW = 0, raf = 0, last = 0, lastText = 0, visible = true, col = null;
   const under = document.createElement('canvas'), over = document.createElement('canvas');
@@ -36,6 +36,7 @@
     c.beginPath(); c.arc(px(i), py(i), r, 0, TAU); c.fill(); c.globalAlpha = 1;
   }
   function settleDot(i) {
+    if (ahead) return;
     uc.globalAlpha = 0.17; uc.strokeStyle = col.edge; uc.lineWidth = 0.7;
     uc.beginPath();
     for (const j of D[i]) { uc.moveTo(px(i), py(i)); uc.lineTo(px(j), py(j)); }
@@ -192,6 +193,11 @@
       const w = k / AGENTS * TAU; return { x: 1.02 * Math.cos(w), y: 1.02 * Math.sin(w), vx: 0, vy: 0, t: 1, job: -1, work: 0 };
     });
     agents.forEach(assign);
+    // The first run opens part-way through, so there is a web to see from the first frame: the same work, done ahead without drawing.
+    ahead = true;
+    for (let k = 0; k < 4000 && checked < N * OPENING; k++) advance(0.05);
+    ahead = false; flashes = [];
+    if (cssW) layers();
   }
 
   function resize() {
@@ -211,13 +217,20 @@
     let near = -1, d = 0.09;
     for (let i = 0; i < N; i++) { const q = Math.hypot(X[i] - x, Y[i] - y); if (q < d) { d = q; near = i; } }
     pointer = Math.hypot(x, y) <= 1.05 ? [x, y] : null; hover = near;
+    if (pointer && (e.type === 'pointerdown' || e.pointerType !== 'mouse')) {
+      document.querySelectorAll('.figs .fig[data-active]').forEach(el => { if (el !== fig) delete el.dataset.active; });
+      fig.dataset.active = '1';
+    }
     text(); if (reduce.matches) draw();
   }
   let timer = 0;
-  const release = () => { clearTimeout(timer); pointer = null; hover = -1; text(); if (reduce.matches) draw(); };
+  const release = () => { clearTimeout(timer); pointer = null; hover = -1; delete fig.dataset.active; text(); if (reduce.matches) draw(); };
+  const hold = () => { clearTimeout(timer); timer = setTimeout(release, 5000); };
   canvas.addEventListener('pointermove', e => { clearTimeout(timer); point(e); });
   canvas.addEventListener('pointerdown', e => { clearTimeout(timer); point(e); });
-  canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') release(); else { clearTimeout(timer); timer = setTimeout(release, 5000); } });
+  canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') release(); else hold(); });
+  canvas.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') hold(); });
+  canvas.addEventListener('pointercancel', hold);
 
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(es => { visible = es[es.length - 1].isIntersecting; last = 0; schedule(); }).observe(canvas);
@@ -239,8 +252,12 @@
     N = n;
     if (reduce.matches) still(); else { begin(); text(); schedule(); }
   }).catch(() => { fig.hidden = true; });
-  if ('IntersectionObserver' in window) {
-    const near = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { near.disconnect(); load(); } }, { rootMargin: '600px' });
+  // Fetch the graph when the figure is near, or else once the page has loaded, so it is there to print without scrolling to it.
+  if ('IntersectionObserver' in window && document.readyState !== 'complete') {
+    let started = false;
+    const start = () => { if (started) return; started = true; near.disconnect(); load(); };
+    const near = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) start(); }, { rootMargin: '600px' });
     near.observe(canvas);
+    window.addEventListener('load', start);
   } else load();
 })();

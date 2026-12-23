@@ -6,10 +6,10 @@
 <title>Zach Conn</title>
 <meta name="description" content="Building high-consequence systems and the engineering organizations behind them. Built FlightAware’s tracking and AI engines and served as CTO through its acquisition by Collins Aerospace. Now Director of Engineering at Collins.">
 <link rel="canonical" href="https://zachconn.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap">
-<script>try{var t=localStorage.getItem("zc-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}try{if(location.hash){var r=document.documentElement;r.style.scrollBehavior="auto";addEventListener("load",function(){setTimeout(function(){r.style.scrollBehavior=""},300)})}}catch(e){}try{var h=decodeURIComponent(location.hash.slice(1));if(["work","news","agenda","education","references","table-1"].indexOf(h)>=0)location.replace("background/#"+h)}catch(e){}</script>
+<link rel="preload" href="fonts/spectral-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<meta name="theme-color" content="#1F1E1C">
+<script>try{var t=localStorage.getItem("zc-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);if(t==="light"){var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="#F4F2EC"}}}catch(e){}try{if(location.hash){var r=document.documentElement;r.style.scrollBehavior="auto";addEventListener("load",function(){setTimeout(function(){r.style.scrollBehavior=""},300)})}}catch(e){}try{var h=decodeURIComponent(location.hash.slice(1));if(["work","news","agenda","education","references","table-1"].indexOf(h)>=0)location.replace("background/#"+h)}catch(e){}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Zach Conn">
 <meta property="og:url" content="https://zachconn.com/">
@@ -19,17 +19,16 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A wireframe globe tiled by ADS-B Compact Position Reporting zones, beside the name Zach Conn.">
+<meta property="og:image:alt" content="A wireframe globe tiled by ADS-B Compact Position Reporting zones, beside the name Zach Conn, Director of Engineering at Collins Aerospace.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@zpconn">
 <meta name="twitter:creator" content="@zpconn">
 <meta name="twitter:title" content="Zach Conn">
 <meta name="twitter:description" content="Building high-consequence systems and the engineering organizations behind them. Built FlightAware’s tracking and AI engines and served as CTO through its acquisition by Collins Aerospace. Now Director of Engineering at Collins.">
 <meta name="twitter:image" content="https://zachconn.com/og.png">
-<meta name="twitter:image:alt" content="A wireframe globe tiled by ADS-B Compact Position Reporting zones, beside the name Zach Conn.">
-<meta name="theme-color" content="#1F1E1C">
+<meta name="twitter:image:alt" content="A wireframe globe tiled by ADS-B Compact Position Reporting zones, beside the name Zach Conn, Director of Engineering at Collins Aerospace.">
 <link rel="alternate" type="text/plain" href="https://zachconn.com/llms.txt" title="llms.txt">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 86.6"%3E%3Cpath fill="%239F4526" d="M50 0L43.75 10.83L56.25 10.83ZM43.75 10.83L37.5 21.65L50 21.65ZM56.25 10.83L50 21.65L62.5 21.65ZM37.5 21.65L31.25 32.48L43.75 32.48ZM31.25 32.48L25 43.3L37.5 43.3ZM43.75 32.48L37.5 43.3L50 43.3ZM62.5 21.65L56.25 32.48L68.75 32.48ZM56.25 32.48L50 43.3L62.5 43.3ZM68.75 32.48L62.5 43.3L75 43.3ZM25 43.3L18.75 54.13L31.25 54.13ZM18.75 54.13L12.5 64.95L25 64.95ZM31.25 54.13L25 64.95L37.5 64.95ZM12.5 64.95L6.25 75.78L18.75 75.78ZM6.25 75.78L0 86.6L12.5 86.6ZM18.75 75.78L12.5 86.6L25 86.6ZM37.5 64.95L31.25 75.78L43.75 75.78ZM31.25 75.78L25 86.6L37.5 86.6ZM43.75 75.78L37.5 86.6L50 86.6ZM75 43.3L68.75 54.13L81.25 54.13ZM68.75 54.13L62.5 64.95L75 64.95ZM81.25 54.13L75 64.95L87.5 64.95ZM62.5 64.95L56.25 75.78L68.75 75.78ZM56.25 75.78L50 86.6L62.5 86.6ZM68.75 75.78L62.5 86.6L75 86.6ZM87.5 64.95L81.25 75.78L93.75 75.78ZM81.25 75.78L75 86.6L87.5 86.6ZM93.75 75.78L87.5 86.6L100 86.6Z"/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 86.6'%3E%3Cstyle%3Epath%7Bfill:%239F4526%7D@media(prefers-color-scheme:dark)%7Bpath%7Bfill:%23E39470%7D%7D%3C/style%3E%3Cpath d='M50 0L43.75 10.83L56.25 10.83ZM43.75 10.83L37.5 21.65L50 21.65ZM56.25 10.83L50 21.65L62.5 21.65ZM37.5 21.65L31.25 32.48L43.75 32.48ZM31.25 32.48L25 43.3L37.5 43.3ZM43.75 32.48L37.5 43.3L50 43.3ZM62.5 21.65L56.25 32.48L68.75 32.48ZM56.25 32.48L50 43.3L62.5 43.3ZM68.75 32.48L62.5 43.3L75 43.3ZM25 43.3L18.75 54.13L31.25 54.13ZM18.75 54.13L12.5 64.95L25 64.95ZM31.25 54.13L25 64.95L37.5 64.95ZM12.5 64.95L6.25 75.78L18.75 75.78ZM6.25 75.78L0 86.6L12.5 86.6ZM18.75 75.78L12.5 86.6L25 86.6ZM37.5 64.95L31.25 75.78L43.75 75.78ZM31.25 75.78L25 86.6L37.5 86.6ZM43.75 75.78L37.5 86.6L50 86.6ZM75 43.3L68.75 54.13L81.25 54.13ZM68.75 54.13L62.5 64.95L75 64.95ZM81.25 54.13L75 64.95L87.5 64.95ZM62.5 64.95L56.25 75.78L68.75 75.78ZM56.25 75.78L50 86.6L62.5 86.6ZM68.75 75.78L62.5 86.6L75 86.6ZM87.5 64.95L81.25 75.78L93.75 75.78ZM81.25 75.78L75 86.6L87.5 86.6ZM93.75 75.78L87.5 86.6L100 86.6Z'/%3E%3C/svg%3E">
 <style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#1F1E1C;color:#EEEAE0}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <style>
 :root {
@@ -103,20 +102,22 @@ a:hover { text-decoration-color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 .nw { white-space: nowrap; }
 
-/* Masthead: the mark, three quiet links and the theme switch */
+/* Masthead: the mark, Background link and the theme switch */
 .masthead { display: flex; align-items: center; gap: 0.75rem 1.5rem; padding-block: 1.35rem 0; }
-.brand { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; }
+.brand { display: inline-flex; align-items: center; padding: 0.5rem; margin: -0.5rem; color: var(--ink); text-decoration: none; }
 .brand svg { width: 1.3rem; height: auto; fill: var(--accent); flex: none; }
 .masthead nav {
   display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem clamp(0.85rem, 0.2rem + 2vw, 1.9rem); margin-left: auto; min-width: 0;
   font-family: var(--mono); font-size: 0.75rem; line-height: 1.6; letter-spacing: 0.12em; text-transform: uppercase;
 }
-.masthead nav a { color: var(--ink-3); text-decoration: none; }
+.masthead nav a { display: inline-block; padding: 0.65rem 0.25rem; margin: -0.65rem -0.25rem; color: var(--ink-3); text-decoration: none; }
 .masthead nav a:hover { color: var(--ink); }
 .theme-toggle {
+  position: relative;
   display: inline-grid; place-items: center; width: 1.75rem; height: 1.75rem; padding: 0; flex: none;
   border: 1px solid var(--rule); border-radius: 999px; background: transparent; color: var(--ink-3); cursor: pointer;
 }
+.theme-toggle::after { content: ""; position: absolute; inset: -0.5rem; }
 .theme-toggle:hover { color: var(--ink); border-color: var(--ink-3); }
 .theme-toggle svg { width: 12px; height: 12px; }
 
@@ -168,15 +169,16 @@ h1 {
 .more { margin: clamp(1rem, 0.8rem + 0.7vw, 1.5rem) 0 0; font-family: var(--mono); font-size: 0.875rem; line-height: 1.5; letter-spacing: 0.02em; }
 
 /* Figures 1 and 2: two disks of one size, the sky and the proof */
-.figs { display: grid; grid-template-columns: repeat(2, var(--globe)); gap: 1rem clamp(1.5rem, 2.4vw, 2.25rem); align-items: start; }
+.figs { display: grid; grid-template-columns: repeat(2, var(--globe)); column-gap: clamp(1.5rem, 2.4vw, 2.25rem); row-gap: 0; align-items: start; }
 .fig { margin: 0; min-width: 0; }
-.fig-stage { position: relative; }
+.figs > .fig { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; grid-row: span 3; }
+.fig-stage { position: relative; min-width: 0; }
 .fig-stage canvas {
   display: block; width: 100%; height: auto; max-width: 100%;
   cursor: crosshair; touch-action: pan-y; -webkit-tap-highlight-color: transparent;
 }
 .fig-stage.globe canvas { aspect-ratio: 1 / 1; }
-.telemetry { margin-top: 0.7rem; }
+.telemetry { margin-top: 0.7rem; min-width: 0; }
 .readout {
   display: flex; flex-wrap: wrap; gap: 0.15rem 1.15rem; margin: 0;
   font-family: var(--mono); font-size: 0.75rem; line-height: 1.65; letter-spacing: 0.06em; color: var(--ink-3);
@@ -190,8 +192,8 @@ h1 {
 .readout b[data-c="lat"], .readout b[data-c="lon"] { min-width: 5.7em; }
 .readout b[data-c="nl"] { min-width: 1.3em; }
 .readout [data-h] { min-width: 3.1em; margin-left: 0.3em; }
-.figs .readout { column-gap: 0.8rem; letter-spacing: 0.02em; }
-.figs .readout b[data-c] { font-size: 0.75rem; }
+.figs .readout { column-gap: 0.65rem; letter-spacing: 0.01em; }
+.figs .readout b[data-c] { font-size: 0.75rem; margin-left: 0.4em; }
 .readout b[data-s="checked"] { min-width: 2.9em; text-align: right; }
 .readout.lemma { flex-wrap: nowrap; }
 .readout.lemma > span { display: flex; min-width: 0; }
@@ -213,17 +215,17 @@ h1 {
   list-style: none; margin: 1rem 0 0; padding: 0;
   display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 0.86fr) minmax(0, 1.15fr); gap: 1.4rem clamp(1.5rem, 0.6rem + 2.2vw, 2.75rem);
 }
+.systems > li { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; align-items: start; }
 .systems .stat { margin: 0; font-family: var(--mono); font-size: 0.75rem; line-height: 1.5; letter-spacing: 0.01em; color: var(--ink-3); }
 .systems .stat b { margin-right: 0.2rem; font-weight: 500; font-size: 1.5rem; line-height: 1; letter-spacing: -0.04em; color: var(--ink); white-space: nowrap; }
 .systems h3 { margin: 0.5rem 0 0; font-size: 1.0625rem; font-weight: 500; line-height: 1.3; }
 .systems h3 span { margin-left: 0.2em; font-size: 0.875rem; font-weight: 400; color: var(--ink-3); white-space: nowrap; }
 .systems p:not(.stat) { margin: 0.3rem 0 0; font-size: 0.9688rem; line-height: 1.45; color: var(--ink-2); }
 
-/* Proofs, papers and patents: newest first, reading across, each led by its year;
-   set a step smaller and tighter than Systems */
+/* Proofs, papers and patents: 2026 verified work across the top row, earlier patent and papers below */
 .shelf {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.1rem clamp(1.25rem, 0.5rem + 1.6vw, 2rem); margin-top: 0.85rem; align-items: start;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.45rem clamp(1.25rem, 0.5rem + 1.6vw, 2rem); margin-top: 0.95rem; align-items: start;
 }
 .shelf h3 { margin: 0.3rem 0 0; font-size: 0.9375rem; font-weight: 500; line-height: 1.3; }
 .kind { margin: 0; }
@@ -233,8 +235,12 @@ h1 {
 .shelf h3 sub, .by sup { font-size: 0.75em; line-height: 0; }
 .item { scroll-margin-top: 1.5rem; border-radius: 4px; transition: background-color 0.6s ease, box-shadow 0.6s ease; }
 .item:target { background: var(--paper-2); box-shadow: 0 0 0 0.6rem var(--paper-2); }
+.shelf > .featured { grid-column: span 2; }
+.shelf > .featured .kind time { font-size: 1.25rem; }
+.shelf > .featured h3 { font-size: 1.0625rem; }
+.shelf > .featured .by { margin-top: 0.3rem; font-size: 0.9375rem; line-height: 1.48; }
 .shelf > .paper { grid-column: span 2; }
-.paper { display: grid; grid-template-columns: minmax(0, 1fr) 7.25rem; column-gap: 1.1rem; align-items: start; }
+.paper { display: grid; grid-template-columns: minmax(0, 1fr) 8.25rem; column-gap: 1.25rem; align-items: start; }
 .fig-gasket .fig-stage { padding-block: 0.85rem 0.9rem; }
 .corner { position: absolute; font-family: var(--mono); font-size: 0.6875rem; line-height: 1; color: var(--ink-3); pointer-events: none; }
 .sky { top: -0.55rem; left: 0; line-height: 1.45; }
@@ -259,22 +265,26 @@ h1 {
   font-family: var(--mono); font-size: 0.75rem; line-height: 1.6; letter-spacing: 0.02em; color: var(--ink-3);
 }
 .foot .meta span + span { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.1rem; }
-.foot .meta a { text-decoration: none; }
+.foot .meta a { display: inline-block; padding-block: 0.6rem; margin-block: -0.6rem; text-decoration: none; }
 .foot .meta a:hover { color: var(--ink); }
+.epigraph { margin: 0.85rem 0 0; font-size: 0.9375rem; font-style: italic; line-height: 1.5; color: var(--ink-3); }
 
 /* Home, at narrower widths */
+@media (max-width: 1360px) and (min-width: 1081px) {
+  .figs .readout, .figs .readout b[data-c] { font-size: 0.6875rem; }
+  .figs .readout { column-gap: 0.5rem; letter-spacing: 0; }
+  .figs .readout b[data-c] { margin-left: 0.32em; }
+}
 @media (max-width: 1180px) {
   .systems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shelf > .featured { grid-column: auto; }
+  .shelf > .paper { grid-column: 1 / -1; }
 }
 @media (max-width: 1080px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero-text { padding-bottom: 0; }
-  .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.5rem; }
-  .fig-globe .fig-stage { max-width: 22rem; }
-}
-@media (max-width: 900px) {
-  .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .shelf > .paper { grid-column: 1 / -1; }
+  .figs { grid-template-columns: repeat(2, minmax(0, 22rem)); justify-content: center; margin-top: 1.5rem; }
 }
 @media (max-width: 880px) {
   .hero { padding-top: clamp(0.85rem, 2.2vh, 1.5rem); }
@@ -287,20 +297,34 @@ h1 {
 }
 @media (max-width: 560px) {
   .shelf { grid-template-columns: minmax(0, 1fr); }
-  /* On a phone the two disks sit side by side, with both captions under them. */
-  .figs { gap: 0.5rem 1rem; }
-  .figs .fig { display: contents; }
+  .shelf > .featured, .shelf > .paper { grid-column: auto; }
+  /* On a phone the two disks sit side by side, with both captions under them; tapping a disk reveals its readout. */
+  .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1rem; }
+  .figs > .fig { display: contents; }
   .figs .fig-stage { order: 1; width: 100%; }
   .figs .telemetry, .sky { display: none; }
-  .figs figcaption { order: 2; grid-column: 1 / -1; margin: 0; text-align: left; max-width: none; }
+  .figs .fig[data-active] .telemetry {
+    display: block; order: 2; grid-column: 1 / -1;
+    margin-top: 0.1rem; padding: 0.45rem 0.65rem;
+    background: var(--paper-2); border: 1px solid var(--rule); border-radius: 4px;
+  }
+  .figs .fig[data-active] .readout { justify-content: flex-start; }
+  .figs figcaption { order: 3; grid-column: 1 / -1; margin: 0; text-align: left; max-width: none; }
   .masthead { gap: 0.5rem 0.6rem; padding-top: 1.1rem; }
   .systems { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
-  .paper { grid-template-columns: minmax(0, 1fr) 6.5rem; column-gap: 1rem; }
+  .paper { grid-template-columns: minmax(0, 1fr) 6.75rem; column-gap: 1rem; }
   .readout { font-size: 0.6875rem; }
   .readout b[data-c] { font-size: 0.75rem; }
 }
 @media (max-width: 384px) {
   .masthead { column-gap: 0.5rem; }
+}
+/* Print. The script switches to the light theme; its light weight may not be loaded by then, so keep the regular. */
+@media print {
+  :root[data-theme] { --display-weight: 400; }
+  .theme-toggle { display: none; }
+  .systems > li, .item, .fig { break-inside: avoid; }
+  .sect-head { break-after: avoid; }
 }
 </style>
 </head>
@@ -326,7 +350,7 @@ h1 {
           <p class="soft">Built FlightAware’s tracking and AI engines and served as CTO through its acquisition by <span class="nw">Collins Aerospace</span>. Now Director of Engineering at&nbsp;Collins.</p>
         </div>
         <p class="thesis"><span class="lead">What I’m currently thinking about:</span> <span class="nw">Machine-checked</span> proofs can shift the verification bottleneck in <span class="nw">safety-critical</span> software. How far can autonomous verification scale?</p>
-        <p class="more"><a href="background/">Full background →</a></p>
+        <p class="more"><a href="background/">Background, press &amp; essays →</a></p>
       </div>
 
       <div class="figs">
@@ -371,7 +395,7 @@ h1 {
           <p>Built <a href="https://www.flightaware.com/about/data-sources">HyperFeed</a>, the core distributed <span class="nw">flight-tracking</span> engine, through 10× growth; early engineer through CTO and acquisition by Collins Aerospace.</p>
         </li>
         <li>
-          <p class="stat"><b>34,000+</b> ground receivers</p>
+          <p class="stat"><b>41,000+</b> ground receivers</p>
           <h3>Global ADS-B Network</h3>
           <p>FlightAware’s worldwide <a href="https://flightaware.com/adsb/">network of ground receivers</a>, picking up the positions aircraft broadcast.</p>
         </li>
@@ -388,15 +412,15 @@ h1 {
         <h2 id="writing-h">Proofs, papers &amp; patents</h2>
       </header>
       <div class="shelf">
-        <article class="item" id="ref-4">
+        <article class="item featured" id="ref-4">
           <p class="kind"><time datetime="2026">2026</time> Formal proof</p>
           <h3><a href="https://github.com/zpconn/char2-chowla-twin-primes">Prime correlations over <span class="nw">F<sub><i>q</i></sub>[<i>T</i>]</span> in characteristic 2</a></h3>
           <p class="by">Extends theorems of Sawin and Shusterman (<i>Annals of Mathematics</i>, 2022) from odd characteristic, for large enough <i>q</i>. A demonstration of frontier research enabled by autonomous verification: small orchestrated swarms built a research library over months, another agent derived the proof, and Lean&nbsp;4 checks every step. Preprint: <a href="https://hexagonmath.org/2612.01091v1">hexagon:2612.01091</a></p>
         </article>
-        <article class="item" id="lean1090">
+        <article class="item featured" id="lean1090">
           <p class="kind"><time datetime="2026">2026</time> Verified software</p>
-          <h3><a href="https://github.com/zpconn/lean1090">lean1090</a></h3>
-          <p class="by">An <span class="nw">ADS-B</span> and Mode&nbsp;S decoder in pure Lean&nbsp;4, proved to match its reference specification on every possible input. Coding agents rewrote it for speed over 26 rounds, and every round had to pass the proofs again. On the project’s benchmark it decodes 2.67× as fast as rs1090, a Rust decoder, on a single core.</p>
+          <h3><a href="https://github.com/zpconn/lean1090">lean1090: verified <span class="nw">ADS-B</span> and Mode&nbsp;S decoder</a></h3>
+          <p class="by">Written in pure Lean&nbsp;4 and proved to match its reference specification on every possible input. Coding agents rewrote it for speed over 26 rounds, and every round had to pass the proofs again. On the project’s benchmark it decodes 2.67× as fast as rs1090, a Rust decoder, on a single core. Benchmark: <a href="background/#fig-4">26-round chart</a></p>
         </article>
         <article class="item" id="ref-2">
           <p class="kind"><time datetime="2019">2019</time> Patent</p>
@@ -434,20 +458,21 @@ h1 {
         <p class="where label">Houston, Texas</p>
       </div>
       <p class="meta"><span>Rice University (B.A. Math)</span><span>© 2026 Zach Conn <a href="background/#figures">[figure notes]</a> <a href="llms.txt">[llms.txt]</a><button type="button" class="plane-toggle" id="plane-toggle" aria-pressed="false" aria-label="Fly a plane behind the cursor" title="Take off"><svg viewBox="0 0 32 16" fill="currentColor" aria-hidden="true"><circle cx="3" cy="8" r="0.8" opacity="0.4"/><circle cx="8" cy="8" r="1" opacity="0.65"/><circle cx="13" cy="8" r="1.2" opacity="0.9"/><g class="craft"><path transform="translate(24 8) rotate(90) scale(0.6)" d="M0 -12C1 -12 1.6 -10.4 1.6 -8.6L1.6 -2.6L11 4.4L11 6.6L1.6 3.2L1.3 7.4L4.8 10L4.8 11.4L0 10.3L-4.8 11.4L-4.8 10L-1.3 7.4L-1.6 3.2L-11 6.6L-11 4.4L-1.6 -2.6L-1.6 -8.6C-1.6 -10.4 -1 -12 0 -12Z"/></g></svg></button></span></p>
+      <p class="epigraph" title="问渠哪得清如许，为有源头活水来">Ask how the pond stays so clear: living water flows from the source.</p>
     </footer>
     </div>
   </main>
 </div>
 
 <script>
-// Figures below the fold are set up only as they near the viewport, so first paint waits on nothing but Figures 1 and 2.
+// Figures below the fold are set up only as they near the viewport or the page is printed, so first paint waits on nothing but Figures 1 and 2.
 const lazy = (el, init) => {
   if (!el) return;
   if (!('IntersectionObserver' in window)) { init(); return; }
-  const io = new IntersectionObserver(es => {
-    if (es.some(e => e.isIntersecting)) { io.disconnect(); init(); }
-  }, { rootMargin: '240px' });
+  const start = () => { io.disconnect(); removeEventListener('beforeprint', start); init(); };
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) start(); }, { rootMargin: '240px' });
   io.observe(el);
+  addEventListener('beforeprint', start);
 };
 (() => {
   const stage = document.querySelector('[data-cpr]');
@@ -502,8 +527,27 @@ const lazy = (el, init) => {
     }
     return v;
   }
-  // Every zone, as filled bricks; mortar lines mark the band edges and zone boundaries.
-  const tiles = [], mortar = [];
+  // Unit vectors on the sphere.
+  const vec = (lat, lon) => [Math.cos(lat * D) * Math.cos(lon * D), Math.cos(lat * D) * Math.sin(lon * D), Math.sin(lat * D)];
+  const norm = v => { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; };
+  const toLL = v => [Math.asin(Math.max(-1, Math.min(1, v[2]))) / D, Math.atan2(v[1], v[0]) / D];
+  // Bounding cap for a polyline/polygon: skip projecting it when the entire cap is behind the horizon.
+  function bound(v) {
+    let sx = 0, sy = 0, sz = 0;
+    for (let o = 0; o < v.length; o += 4) { sx += v[o] * v[o + 2]; sy += v[o] * v[o + 3]; sz += v[o + 1]; }
+    const l = Math.hypot(sx, sy, sz);
+    if (l < 1e-6) return [v, 0, 0, 1, -2];
+    const cx = sx / l, cy = sy / l, cz = sz / l;
+    let md = 1;
+    for (let o = 0; o < v.length; o += 4) {
+      const d = v[o] * v[o + 2] * cx + v[o] * v[o + 3] * cy + v[o + 1] * cz;
+      if (d < md) md = d;
+    }
+    if (md <= 0) return [v, cx, cy, cz, -2];
+    return [v, cx, cy, cz, -(Math.sqrt(Math.max(0, 1 - md * md)) + 0.04)];
+  }
+  // Bands filled in strips of one color; mortar lines mark the band edges and zone boundaries.
+  const bands = Array.from({ length: 59 }, () => []), mortar = [];
   const seg = (la, lb, a, b) => {           // a polyline along a parallel or a meridian
     const m = Math.max(1, Math.ceil(Math.max(Math.abs(b - a), Math.abs(lb - la)) / 2));
     const v = new Float32Array((m + 1) * 4);
@@ -514,17 +558,17 @@ const lazy = (el, init) => {
     return v;
   };
   for (let n = 59; n >= 1; n--) {
-    const i = 59 - n, [lo, hi] = band(n), w = 360 / n;
+    const i = 59 - n, [lo, hi] = band(n), w = 360 / n, chunks = n === 1 ? 1 : Math.min(n, 8), sw = 360 / chunks;
     for (const h of [1, -1]) {
       const la = h > 0 ? lo : -hi, lb = h > 0 ? hi : -lo;
-      for (let k = 0; k < n; k++) {
-        tiles.push([i, zone(la, lb, k * w, (k + 1) * w)]);
-        if (n > 1) mortar.push(seg(la, lb, k * w, k * w));
+      for (let k = 0; k < chunks; k++) bands[i].push(bound(zone(la, lb, k * sw, (k + 1) * sw)));
+      if (n > 1) {
+        for (let k = 0; k < n; k++) mortar.push(bound(seg(la, lb, k * w, k * w)));
+        mortar.push(bound(seg(h > 0 ? hi : -hi, h > 0 ? hi : -hi, 0, 360)));
       }
-      if (n > 1) mortar.push(seg(h > 0 ? hi : -hi, h > 0 ? hi : -hi, 0, 360));
     }
   }
-  mortar.push(seg(0, 0, 0, 360));
+  mortar.push(bound(seg(0, 0, 0, 360)));
   // Coastlines (Natural Earth 1:110m), delta-encoded in fifths of a degree.
   const coast = JSON.parse(stage.querySelector('script').textContent).map(d => {
     const v = new Float32Array(d.length * 2);
@@ -534,13 +578,9 @@ const lazy = (el, init) => {
       const la = y / 5 * D, lo = x / 5 * D;
       v[o] = Math.cos(la); v[o + 1] = Math.sin(la); v[o + 2] = Math.cos(lo); v[o + 3] = Math.sin(lo);
     }
-    return v;
+    return bound(v);
   });
 
-  // Unit vectors on the sphere.
-  const vec = (lat, lon) => [Math.cos(lat * D) * Math.cos(lon * D), Math.cos(lat * D) * Math.sin(lon * D), Math.sin(lat * D)];
-  const norm = v => { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; };
-  const toLL = v => [Math.asin(Math.max(-1, Math.min(1, v[2]))) / D, Math.atan2(v[1], v[0]) / D];
   function slerp(a, b, t) {
     const d = Math.max(-1, Math.min(1, a[0] * b[0] + a[1] * b[1] + a[2] * b[2])), w = Math.acos(d);
     if (w < 1e-6) return b.slice();
@@ -567,6 +607,9 @@ const lazy = (el, init) => {
   let pointer = null;
   let cssW = 0, raf = 0, last = 0, lastText = 0, visible = true;
   let col = null;
+  // Static globe (bands, mortar, coastlines) cached offscreen so hover, dwell and small camera steps avoid re-projecting it.
+  const base = document.createElement('canvas'), bc = base.getContext('2d');
+  let baseCam = null, baseDirty = true;
 
   // Colors from the page's tokens, mixed in OKLab.
   const hex = t => {
@@ -609,17 +652,20 @@ const lazy = (el, init) => {
       accent: rgb(accent), wash: rgb(accent, 0.3), route: rgb(accent, 0.8),
       label: rgb(get('--ink-2')), paper: rgb(get('--paper'))
     };
+    baseDirty = true;
   }
 
   function draw() {
     if (!cssW || !col) return;
     const W = canvas.width, dpr = W / cssW;
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    ctx.clearRect(0, 0, W, W);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const c = cssW / 2, R = c - 4;
-    const [p0, l0] = toLL(cam);
+    const camDot = baseCam ? cam[0] * baseCam[0] + cam[1] * baseCam[1] + cam[2] * baseCam[2] : -1;
+    const rebuild = baseDirty || camDot < 0.999999;
+    if (rebuild) { baseCam = cam.slice(); baseDirty = false; }
+    const view = baseCam;
+    const [p0, l0] = toLL(view);
     const cp = Math.cos(p0 * D), sp = Math.sin(p0 * D), cL = Math.cos(l0 * D), sL = Math.sin(l0 * D);
+    const fx = cp * cL, fy = cp * sL, fz = sp;
     let X = 0, Y = 0, Z = 0;
     const proj = (v, o) => {
       const cl = v[o], sl = v[o + 1], cq = v[o + 2], sq = v[o + 3];
@@ -627,7 +673,7 @@ const lazy = (el, init) => {
       X = cl * sd; Y = cp * sl - sp * cl * cd; Z = sp * sl + cp * cl * cd;
     };
     // Trace a closed zone; vertices behind the globe are pushed out to its rim.
-    const trace = (path, v) => {
+    const trace = (target, v) => {
       let seen = false;
       for (let o = 0; o < v.length; o += 4) { proj(v, o); if (Z > 0) { seen = true; break; } }
       if (!seen) return false;
@@ -635,51 +681,71 @@ const lazy = (el, init) => {
         proj(v, o);
         let x = X, y = Y;
         if (Z < 0) { const k = 1 / (Math.hypot(x, y) || 1); x *= k; y *= k; }
-        if (o === 0) path.moveTo(c + R * x, c - R * y); else path.lineTo(c + R * x, c - R * y);
+        if (o === 0) target.moveTo(c + R * x, c - R * y); else target.lineTo(c + R * x, c - R * y);
       }
-      path.closePath();
+      target.closePath();
       return true;
     };
-    const line = (v, closed, skip) => {
+    const line = (target, v, closed, skip) => {
       let down = false;
       const n = v.length / 4;
       for (let j = 0; j < n + (closed ? 1 : 0); j++) {
         const o = (j % n) * 4;
         proj(v, o);
         if (Z < 0.01 || (skip && v[o + 1] < -0.994)) { down = false; continue; }
-        if (down) ctx.lineTo(c + R * X, c - R * Y); else { ctx.moveTo(c + R * X, c - R * Y); down = true; }
+        if (down) target.lineTo(c + R * X, c - R * Y); else { target.moveTo(c + R * X, c - R * Y); down = true; }
       }
     };
 
-    ctx.beginPath(); ctx.arc(c, c, R, 0, TAU); ctx.fillStyle = col.disc; ctx.fill();
+    if (rebuild) {
+      if (base.width !== W) base.width = base.height = W;
+      bc.setTransform(1, 0, 0, 1, 0, 0);
+      bc.clearRect(0, 0, W, W);
+      bc.setTransform(dpr, 0, 0, dpr, 0, 0);
+      bc.beginPath(); bc.arc(c, c, R, 0, TAU); bc.fillStyle = col.disc; bc.fill();
+      for (let i = 0; i < 59; i++) {
+        bc.beginPath();
+        for (const [v, cx, cy, cz, md] of bands[i]) {
+          if (cx * fx + cy * fy + cz * fz < md) continue;
+          trace(bc, v);
+        }
+        bc.fillStyle = col.band[i]; bc.fill();
+      }
+      bc.beginPath();
+      for (const [v, cx, cy, cz, md] of mortar) {
+        if (cx * fx + cy * fy + cz * fz < md) continue;
+        line(bc, v, false, false);
+      }
+      bc.strokeStyle = col.mortar; bc.lineWidth = 0.75; bc.stroke();
+      bc.beginPath();
+      for (const [v, cx, cy, cz, md] of coast) {
+        if (cx * fx + cy * fy + cz * fz < md) continue;
+        line(bc, v, true, true);
+      }
+      bc.strokeStyle = col.coast; bc.lineWidth = 0.8; bc.lineJoin = 'round'; bc.stroke();
+    }
 
-    const paths = col.band.map(() => new Path2D());
-    for (const [i, v] of tiles) trace(paths[i], v);
-    paths.forEach((p, i) => { ctx.fillStyle = col.band[i]; ctx.fill(p); });
-    ctx.beginPath();
-    for (const v of mortar) line(v, false, false);
-    ctx.strokeStyle = col.mortar; ctx.lineWidth = 0.75; ctx.stroke();
-
-    ctx.beginPath();
-    for (const v of coast) line(v, true, true);
-    ctx.strokeStyle = col.coast; ctx.lineWidth = 0.8; ctx.lineJoin = 'round'; ctx.stroke();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, W, W);
+    ctx.drawImage(base, 0, 0);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
     // The aircraft's zone, its route and its endpoints.
     const [la, lo] = toLL(plane), n = NL(la), [b0, b1] = band(n), w = 360 / n, k = Math.floor(mod(lo, 360) / w);
-    const here = new Path2D();
-    if (trace(here, la >= 0 ? zone(b0, b1, k * w, (k + 1) * w) : zone(-b1, -b0, k * w, (k + 1) * w))) {
-      ctx.fillStyle = col.wash; ctx.fill(here);
-      ctx.strokeStyle = col.accent; ctx.lineWidth = 1; ctx.stroke(here);
+    ctx.beginPath();
+    if (trace(ctx, la >= 0 ? zone(b0, b1, k * w, (k + 1) * w) : zone(-b1, -b0, k * w, (k + 1) * w))) {
+      ctx.fillStyle = col.wash; ctx.fill();
+      ctx.strokeStyle = col.accent; ctx.lineWidth = 1; ctx.stroke();
     }
     if (sky.legs) {
-      const { legs } = sky, t = sky.t, f = [cp * cL, cp * sL, sp], N = [-sp * cL, -sp * sL, cp];
+      const { legs } = sky, t = sky.t, N = [-sp * cL, -sp * sL, cp];
       ctx.beginPath();
       for (const i of sky.live) {
         const o = i * 10, T = legs[o + 7], w = legs[o + 8], q = legs[o + 9];
         const u = mod(t - legs[o + 6], MARKS), at = v => {
           const g = T ? v / T : 0, a = q ? Math.sin((1 - g) * w) * q : 1 - g, b = q ? Math.sin(g * w) * q : g;
           const x = legs[o] * a + legs[o + 3] * b, y = legs[o + 1] * a + legs[o + 4] * b, z = legs[o + 2] * a + legs[o + 5] * b;
-          X = y * cL - x * sL; Y = x * N[0] + y * N[1] + z * N[2]; Z = x * f[0] + y * f[1] + z * f[2];
+          X = y * cL - x * sL; Y = x * N[0] + y * N[1] + z * N[2]; Z = x * fx + y * fy + z * fz;
         };
         if (u > T) continue;
         at(u);
@@ -691,7 +757,7 @@ const lazy = (el, init) => {
       ctx.strokeStyle = col.traffic; ctx.lineWidth = Math.max(0.5, 0.95 * R / 165); ctx.lineCap = 'round'; ctx.stroke(); ctx.lineCap = 'butt';
     }
 
-    ctx.beginPath(); line(ROUTE, false, false);
+    ctx.beginPath(); line(ctx, ROUTE, false, false);
     ctx.setLineDash([3, 3]); ctx.strokeStyle = col.route; ctx.lineWidth = 1.25; ctx.stroke(); ctx.setLineDash([]);
 
     ctx.font = '500 10.5px "IBM Plex Mono", ui-monospace, monospace';
@@ -806,15 +872,17 @@ const lazy = (el, init) => {
     cssW = w;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     canvas.width = canvas.height = Math.round(w * dpr);
+    baseDirty = true;
     draw();
   }
 
   // Pointer: place the aircraft at the point of the globe under the cursor.
+  const figEl = stage.closest('.fig');
   function locate(e) {
     const r = canvas.getBoundingClientRect(), cc = r.width / 2, R = cc - 4;
     const x = (e.clientX - r.left - cc) / R, y = (cc - (e.clientY - r.top)) / R, q = x * x + y * y;
     if (q > 1) return null;
-    const z = Math.sqrt(1 - q), [p0, l0] = toLL(cam), cp = Math.cos(p0 * D), sp = Math.sin(p0 * D);
+    const z = Math.sqrt(1 - q), [p0, l0] = toLL(baseCam || cam), cp = Math.cos(p0 * D), sp = Math.sin(p0 * D);
     const lat = Math.asin(Math.max(-1, Math.min(1, z * sp + y * cp))) / D;
     const lon = l0 + Math.atan2(x, z * cp - y * sp) / D;
     return vec(lat, lon);
@@ -825,10 +893,15 @@ const lazy = (el, init) => {
     if (!v) return;
     clearTimeout(holdTimer);
     pointer = v;
+    if (figEl && (e.type === 'pointerdown' || e.pointerType !== 'mouse')) {
+      document.querySelectorAll('.figs .fig[data-active]').forEach(el => { if (el !== figEl) delete el.dataset.active; });
+      figEl.dataset.active = '1';
+    }
     if (reduce.matches) settle(); else schedule();
   };
   const release = () => {
     clearTimeout(holdTimer);
+    if (figEl) delete figEl.dataset.active;
     if (!pointer) return;
     pointer = null;
     if (reduce.matches) settle(); else schedule();
@@ -936,13 +1009,15 @@ lazy(document.querySelector('[data-gasket]'), () => {
   };
   function palette() {
     const cs = getComputedStyle(document.documentElement);
+    const dark = document.documentElement.getAttribute('data-theme') !== 'light';
     const neg = toLab(hex(cs.getPropertyValue('--fig-neg')));
     const mid = toLab(hex(cs.getPropertyValue('--fig-mid')));
     const pos = toLab(hex(cs.getPropertyValue('--fig-pos')));
+    if (dark) mid[0] = Math.max(mid[0], 0.52);
     lut = [];
     for (let i = 0; i < BANDS; i++) {
       const t = (i / (BANDS - 1)) * 2 - 1;
-      const end = t < 0 ? neg : pos, u = Math.abs(t);
+      const end = t < 0 ? neg : pos, u = dark ? Math.pow(Math.abs(t), 0.78) : Math.abs(t);
       const c = fromLab([0, 1, 2].map(j => mid[j] + (end[j] - mid[j]) * u));
       lut.push('rgb(' + c.join(',') + ')');
     }
@@ -1019,7 +1094,7 @@ lazy(document.querySelector('[data-gasket]'), () => {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     canvas.width = Math.round(w * dpr);
     canvas.height = Math.round(w * SQ * dpr);
-    const L = w >= 640 ? 7 : w >= 260 ? 6 : 5;
+    const L = w >= 640 ? 7 : w >= 260 ? 6 : w >= 170 ? 5 : 4;
     if (L !== level) geometry(L);
     draw();
   }
@@ -1072,14 +1147,23 @@ lazy(document.querySelector('[data-gasket]'), () => {
 });
 
 (() => {
+  // Print on white: use the light theme for the printer, figures included, then put the reader's own theme back.
+  const root = document.documentElement;
+  let theme = null;
+  addEventListener('beforeprint', () => { theme = root.getAttribute('data-theme'); root.setAttribute('data-theme', 'light'); });
+  addEventListener('afterprint', () => { if (theme) root.setAttribute('data-theme', theme); else root.removeAttribute('data-theme'); });
+})();
+(() => {
   const btn = document.getElementById('theme-toggle');
   if (!btn) return;
   const root = document.documentElement;
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
   const current = () => root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
   const label = () => {
-    const next = current() === 'dark' ? 'light' : 'dark';
+    const mode = current(), next = mode === 'dark' ? 'light' : 'dark';
     btn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
     btn.title = 'Switch to ' + next + ' theme';
+    if (themeMeta) themeMeta.content = mode === 'light' ? '#F4F2EC' : '#1F1E1C';
   };
   btn.addEventListener('click', () => {
     const next = current() === 'dark' ? 'light' : 'dark';
